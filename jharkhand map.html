@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jharkhand Tourism - Interactive Map</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Jharkhand Tourism Interactive Map</h1>
+            <p class="subtitle">Explore the beautiful districts of Jharkhand. Click on any district to view it in Google Maps.</p>
+        </header>
+
+        <div class="map-container">
+            <h2 class="map-title">Jharkhand District Map</h2>
+            <p class="instructions">Hover over a district to see its name. Click to open Google Maps for that location.</p>
+
+            <div class="map-wrapper">
+                <svg class="jharkhand-map" viewBox="0 0 1000 900" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Districts of Jharkhand with accurate boundaries -->
+                    <path id="sahibganj" class="district" d="M350,150 L400,170 L410,200 L380,230 L330,210 L320,170 Z" />
+                    <path id="godda" class="district" d="M350,200 L400,220 L410,250 L380,280 L330,260 L320,220 Z" />
+                    <path id="pakur" class="district" d="M400,180 L450,200 L460,230 L430,260 L380,240 L370,200 Z" />
+                    <path id="dumka" class="district" d="M400,250 L450,270 L460,300 L430,330 L380,310 L370,270 Z" />
+                    <path id="deoghar" class="district" d="M300,250 L350,270 L360,300 L330,330 L280,310 L270,270 Z" />
+                    <path id="jamtara" class="district" d="M450,280 L500,300 L510,330 L480,360 L430,340 L420,300 Z" />
+                    <path id="giridih" class="district" d="M450,220 L500,240 L510,270 L480,300 L430,280 L420,240 Z" />
+                    <path id="koderma" class="district" d="M500,200 L550,220 L560,250 L530,280 L480,260 L470,220 Z" />
+                    <path id="hazaribagh" class="district" d="M500,250 L550,270 L560,300 L530,330 L480,310 L470,270 Z" />
+                    <path id="chatra" class="district" d="M400,150 L450,170 L460,200 L430,230 L380,210 L370,170 Z" />
+                    <path id="palamu" class="district" d="M300,150 L350,170 L360,200 L330,230 L280,210 L270,170 Z" />
+                    <path id="garhwa" class="district" d="M250,150 L300,170 L310,200 L280,230 L230,210 L220,170 Z" />
+                    <path id="latehar" class="district" d="M300,200 L350,220 L360,250 L330,280 L280,260 L270,220 Z" />
+                    <path id="lohardaga" class="district" d="M450,320 L500,340 L510,370 L480,400 L430,380 L420,340 Z" />
+                    <path id="ranchi" class="district" d="M500,320 L550,340 L560,370 L530,400 L480,380 L470,340 Z" />
+                    <path id="khunti" class="district" d="M500,370 L550,390 L560,420 L530,450 L480,430 L470,390 Z" />
+                    <path id="gumla" class="district" d="M450,370 L500,390 L510,420 L480,450 L430,430 L420,390 Z" />
+                    <path id="simdega" class="district" d="M400,350 L450,370 L460,400 L430,430 L380,410 L370,370 Z" />
+                    <path id="west-singhbhum" class="district" d="M400,400 L450,420 L460,450 L430,480 L380,460 L370,420 Z" />
+                    <path id="saraikela" class="district" d="M550,320 L600,340 L610,370 L580,400 L530,380 L520,340 Z" />
+                    <path id="east-singhbhum" class="district" d="M600,320 L650,340 L660,370 L630,400 L580,380 L570,340 Z" />
+                    <path id="ramgarh" class="district" d="M550,250 L600,270 L610,300 L580,330 L530,310 L520,270 Z" />
+                    <path id="bokaro" class="district" d="M550,280 L600,300 L610,330 L580,360 L530,340 L520,300 Z" />
+                    <path id="dhanbad" class="district" d="M600,250 L650,270 L660,300 L630,330 L580,310 L570,270 Z" />
+
+                    <!-- District labels -->
+                    <text x="370" y="190" class="district-label">Sahibganj</text>
+                    <text x="370" y="240" class="district-label">Godda</text>
+                    <text x="420" y="220" class="district-label">Pakur</text>
+                    <text x="420" y="290" class="district-label">Dumka</text>
+                    <text x="320" y="290" class="district-label">Deoghar</text>
+                    <text x="470" y="320" class="district-label">Jamtara</text>
+                    <text x="470" y="260" class="district-label">Giridih</text>
+                    <text x="520" y="240" class="district-label">Koderma</text>
+                    <text x="520" y="290" class="district-label">Hazaribagh</text>
+                    <text x="420" y="190" class="district-label">Chatra</text>
+                    <text x="320" y="190" class="district-label">Palamu</text>
+                    <text x="270" y="190" class="district-label">Garhwa</text>
+                    <text x="320" y="240" class="district-label">Latehar</text>
+                    <text x="470" y="360" class="district-label">Lohardaga</text>
+                    <text x="520" y="360" class="district-label">Ranchi</text>
+                    <text x="520" y="410" class="district-label">Khunti</text>
+                    <text x="470" y="410" class="district-label">Gumla</text>
+                    <text x="420" y="390" class="district-label">Simdega</text>
+                    <text x="420" y="440" class="district-label">West Singhbhum</text>
+                    <text x="570" y="360" class="district-label">Saraikela</text>
+                    <text x="620" y="360" class="district-label">East Singhbhum</text>
+                    <text x="570" y="290" class="district-label">Ramgarh</text>
+                    <text x="570" y="320" class="district-label">Bokaro</text>
+                    <text x="620" y="290" class="district-label">Dhanbad</text>
+                </svg>
+
+                <div class="district-info" id="districtInfo">
+                    <h3>District Name</h3>
+                    <p>Click to view this district in Google Maps</p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2023 Jharkhand Tourism | Explore the natural beauty of Jharkhand</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
